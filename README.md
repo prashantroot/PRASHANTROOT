@@ -1,27 +1,117 @@
-# 👋 Hi, I'm Prashant
+<!-- ============================================================
+  PRASHANT — GitHub Profile README (animated dashboard edition)
+  Needs: ./assets/*.svg (banner, divider, flow, card-*.svg)
+  Keep your existing ./profile-summary-card-output/ folder too.
+  Accent: #00E5A0 — edit the SVGs in /assets to restyle.
+============================================================= -->
 
-### **Information Technology Student | Full-Stack Engineer | Product Builder**
+<div align="center">
 
-I build digital products at the intersection of **software, design, product thinking, and business**.
+<img src="./assets/banner.svg" alt="Prashant — Full-Stack Engineer, Product Designer, Builder" width="100%" />
 
-I enjoy understanding the problem behind a product, designing the experience, building the system, studying the market, and continuously improving what I create.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=18&duration=2800&pause=900&color=00E5A0&center=true&vCenter=true&width=720&lines=I+build+products+end-to-end;Problem+%E2%86%92+Design+%E2%86%92+Code+%E2%86%92+Market;Full-stack+engineering+with+a+designer%27s+eye;Currently+building+Svaansh+%F0%9F%9A%A7" alt="typing intro" />
+</a>
 
----
+<br/><br/>
+
+<a href="[PORTFOLIO_LINK]"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=safari&logoColor=00E5A0" /></a>
+<a href="[LINKEDIN_LINK]"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="[MEDIUM_LINK]"><img src="https://img.shields.io/badge/MEDIUM-0d1117?style=for-the-badge&logo=medium&logoColor=white" /></a>
+<a href="[FIGMA_LINK]"><img src="https://img.shields.io/badge/FIGMA-0d1117?style=for-the-badge&logo=figma&logoColor=white" /></a>
+<a href="mailto:[YOUR_EMAIL]"><img src="https://img.shields.io/badge/HIRE%20ME-00E5A0?style=for-the-badge&logo=gmail&logoColor=black" /></a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=prashantroot&label=PROFILE%20VIEWS&color=00E5A0&style=flat-square&labelColor=0d1117" />
+
+<img src="./assets/divider.svg" width="100%" />
+
+</div>
+
+## 👋 The Short Story
+
+I'm an **Information Technology student** who refuses to pick just one lane.
+
+I start with the **problem**, design the **experience**, build the **system**, study the **market**, and keep improving what I ship. That loop is how I work, and it's why I design what I build and build what I design.
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+
+**🟢 Right now**
+- 🚧 Building **Svaansh**, a government career platform
+- 🎮 Designing **The Whispers of Bhangarh**
+- 🔒 Working on private product and startup ideas
+
+    </td>
+    <td width="50%" valign="top">
+
+**💬 Ask me about**
+- Full-stack architecture (React · Fastify · Postgres)
+- UI/UX, user flows and design systems
+- Product research and competitor analysis
+- Turning ideas into businesses
+
+    </td>
+  </tr>
+</table>
+
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🚀 What I Work On
 
-- 💻 **Software Engineering** — Full-stack applications, APIs, backend systems & automation
-- 🎨 **UI/UX & Design** — Interfaces, user flows, design systems & visual design
-- 🧠 **Product** — User research, competitor analysis, product reviews & improvement
-- 📊 **Research** — Market trends, analytics, reports, reviews & business models
-- 🎬 **Media** — Video editing, motion & digital content
-- 📈 **Business** — Product strategy, marketing, growth & monetization
+<table width="100%">
+  <tr>
+    <td align="center" width="33%"><h3>💻</h3><b>Software Engineering</b><br/><sub>Full-stack apps · APIs · backend systems · automation</sub></td>
+    <td align="center" width="33%"><h3>🎨</h3><b>UI/UX & Design</b><br/><sub>Interfaces · user flows · design systems · visual design</sub></td>
+    <td align="center" width="33%"><h3>🧠</h3><b>Product</b><br/><sub>User research · competitor analysis · reviews · improvement</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><h3>📊</h3><b>Research</b><br/><sub>Market trends · analytics · reports · business models</sub></td>
+    <td align="center"><h3>🎬</h3><b>Media</b><br/><sub>Video editing · motion · digital content</sub></td>
+    <td align="center"><h3>📈</h3><b>Business</b><br/><sub>Strategy · marketing · growth · monetization</sub></td>
+  </tr>
+</table>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-## 🛠️ Tech Stack
+## 🔍 How I Think About Products
 
-### 💻 Development
+<div align="center">
+  <img src="./assets/flow.svg" alt="Problem, User, Experience, Competition, Market, Business, Improve" width="100%" />
+</div>
+
+I look beyond the code: user behavior and complaints, competitor strengths and weaknesses, market and media trends, industry reports, business models, and usability friction.
+
+> The goal isn't to add more features. It's to understand **what should actually be improved, and why.**
+
+<img src="./assets/divider.svg" width="100%" />
+
+## 🧩 Featured Projects
+
+<div align="center">
+<table>
+  <tr>
+    <td><a href="[SVAANSH_LINK]"><img src="./assets/card-svaansh.svg" width="480" alt="Svaansh" /></a></td>
+    <td><a href="[BHANGARH_LINK]"><img src="./assets/card-bhangarh.svg" width="480" alt="The Whispers of Bhangarh" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="[CRAWLER_REPO_LINK]"><img src="./assets/card-crawler.svg" width="480" alt="Java Web Crawler" /></a></td>
+    <td><img src="./assets/card-private.svg" width="480" alt="Private Projects" /></td>
+  </tr>
+</table>
+</div>
+
+<img src="./assets/divider.svg" width="100%" />
+
+## 🛠️ Toolkit
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+
+**💻 Development**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -30,7 +120,7 @@ I enjoy understanding the problem behind a product, designing the experience, bu
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
-### ⚙️ Backend & Infrastructure
+**⚙️ Backend & Infrastructure**
 
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -40,122 +130,76 @@ I enjoy understanding the problem behind a product, designing the experience, bu
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Bruno](https://img.shields.io/badge/Bruno-F4AA41?style=flat-square&logo=bruno&logoColor=000000)
 
-### 🎨 Design
+    </td>
+    <td width="50%" valign="top">
+
+**🎨 Design**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 
-### 🎬 Video & Motion
+**🎬 Video & Motion**
 
 ![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white)
 ![After Effects](https://img.shields.io/badge/After%20Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=black)
 
-### 🔍 Product & Research
+**🔍 Product & Research**
 
-`Google Search` · `Google Trends` · `Google Analytics` · `Microsoft Clarity` · `Hotjar`
+`Google Search` `Google Trends` `Google Analytics` `Microsoft Clarity` `Hotjar` `Notion` `Miro` `FigJam`
 
-`Notion` · `Miro` · `FigJam`
+**📈 Market & Business**
 
-### 📈 Market & Business Research
+`Competitor Analysis` `Market Trends` `YouTube Trends` `Annual Reports` `Budgets` `Industry News` `Business Models` `User Reviews`
 
-`Competitor Analysis` · `Market Trends` · `YouTube Trends`
-
-`Annual Reports` · `Budgets` · `Industry News`
-
-`Business Models` · `User Reviews` · `Product Analysis`
-
----
-
-## 🔍 Product Thinking
-
-I approach products from more than just the technical side.
-
-**Problem → User → Experience → Competition → Market → Business → Improvement**
-
-I study:
-
-- User behavior and feedback
-- Reviews and complaints
-- Competitor strengths and weaknesses
-- Market and media trends
-- Industry news and reports
-- Business models and monetization
-- Product usability and friction
-
-The goal is not simply to add features, but to understand **what should actually be improved and why.**
-
----
-
-## 🚀 Featured Projects
-
-### Svaansh
-
-**Government Career & Recruitment Platform**
-
-A platform focused on making Indian government jobs, recruitment updates, exams, results, and career information easier to discover and understand.
-
-**Status:** 🚧 Building
-
-`React` `Node.js` `Fastify` `PostgreSQL` `Redis` `Docker`
-
----
-
-### Java Web Crawler
-
-**Web Data Collection & Extraction**
-
-A Java project exploring web crawling, HTTP requests, data extraction, and structured information processing.
-
-`Java` `Web Crawling` `HTTP` `Data Extraction`
-
----
-
-### 🔒 Private Projects
-
-Independent product and startup projects currently under development.
-
-Some work remains private until the products are ready to be publicly revealed.
-
----
-## 📊 GitHub Stats
-
-<table align="center" border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td align="center" style="border: 0;">
-      <img
-        src="./profile-summary-card-output/github_dark/3-stats.svg"
-        alt="GitHub Statistics"
-      />
-    </td>
-    <td align="center" style="border: 0;">
-      <img
-        src="./profile-summary-card-output/github_dark/1-repos-per-language.svg"
-        alt="Repositories per Language"
-      />
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <img
-    src="./profile-summary-card-output/github_dark/0-profile-details.svg"
-    alt="GitHub Profile Details"
-  />
-</p>
+<img src="./assets/divider.svg" width="100%" />
 
-<p align="center">
-  <img 
-    src="https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=prashantroot&theme=default"/>
-  </a>
-</p>
+## 📊 GitHub Dashboard
 
----
+<div align="center">
+<table border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center"><img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Statistics" /></td>
+    <td align="center"><img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repositories per Language" /></td>
+  </tr>
+</table>
 
-## 🎯 What I'm Building Toward
+<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub Profile Details" />
 
-Building **products, brands, and businesses** while developing deep expertise across technology and the disciplines surrounding it.
+<br/>
 
-**Software · Product · Design · Business · Research · Creativity**
+<img src="https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=prashantroot&theme=default" alt="GitHub streak" />
+</div>
+
+<img src="./assets/divider.svg" width="100%" />
+
+<!-- OPTIONAL: remove this section if you don't want writing here -->
+## ✍️ Writing
+
+| Article | Read |
+|---|---|
+| **How Designers Can Market Themselves in the Age of AI** | [Medium →]([LINK]) |
+| **6 Overlay Types Every Designer Should Know** | [Medium →]([LINK]) |
+| **The Laws of UI/UX: 5 Simple Rules Behind Every Good Design** | [Medium →]([LINK]) |
+| **7 Numbers That Explain India's Changing Y Combinator Story** | [Medium →]([LINK]) |
+
+<img src="./assets/divider.svg" width="100%" />
+
+<div align="center">
+
+## 🎯 Building Toward
+
+**Products · Brands · Businesses**
+*with depth across Software · Product · Design · Business · Research · Creativity*
+
+<br/>
 
 > **Build things. Understand people. Improve continuously.**
-> *"Sometimes you fail, and that’s okay. You rest, reset, and start building again—things will get better."*
+> *"Sometimes you fail, and that's okay. You rest, reset, and start building again — things will get better."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:000000&height=90&section=footer" width="100%" />
+
+</div>
