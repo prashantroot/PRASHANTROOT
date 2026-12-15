@@ -15,10 +15,10 @@
 
 <br/><br/>
 
-<a href="[icraus.in]"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=safari&logoColor=00E5A0" /></a>
-<a href="[https://www.linkedin.com/in/prashantroot/]"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="[https://prashantroot.medium.com/]"><img src="https://img.shields.io/badge/MEDIUM-0d1117?style=for-the-badge&logo=medium&logoColor=white" /></a>
-<a href="mailto:[prashantforcontact@gmail.com]"><img src="https://img.shields.io/badge/HIRE%20ME-00E5A0?style=for-the-badge&logo=gmail&logoColor=black" /></a>
+<a href="icraus.in"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=safari&logoColor=00E5A0" /></a>
+<a href="https://www.linkedin.com/in/prashantroot/"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://prashantroot.medium.com/"><img src="https://img.shields.io/badge/MEDIUM-0d1117?style=for-the-badge&logo=medium&logoColor=white" /></a>
+<a href="mailto:prashantforcontact@gmail.com"><img src="https://img.shields.io/badge/HIRE%20ME-00E5A0?style=for-the-badge&logo=gmail&logoColor=black" /></a>
 
 <br/>
 
@@ -179,9 +179,9 @@ I look beyond the code: user behavior and complaints, competitor strengths and w
 | Article | Read |
 |---|---|
 | **How Designers Can Market Themselves in the Age of AI** | [Medium →](https://prashantroot.medium.com/how-designers-can-market-themselves-in-the-age-of-ai-0694fa4143ce) |
-| **6 Overlay Types Every Designer Should Know** | [Medium →]([https://prashantroot.medium.com/6-overlay-types-every-designer-should-know-94c76a833a89]) |
-| **The Laws of UI/UX: 5 Simple Rules Behind Every Good Design** | [Medium →]([https://prashantroot.medium.com/the-laws-of-ui-ux-5-simple-rules-behind-every-good-design-7760dee950ba]) |
-| **How to Apply to Y Combinator in 2026: A Founder’s Guide to Winter 2027 and Beyond** | [Medium →]([https://prashantroot.medium.com/how-to-apply-to-y-combinator-in-2026-a-founders-guide-to-winter-2027-and-beyond-27bbf600e333]) |
+| **6 Overlay Types Every Designer Should Know** | [Medium →](https://prashantroot.medium.com/6-overlay-types-every-designer-should-know-94c76a833a89) |
+| **The Laws of UI/UX: 5 Simple Rules Behind Every Good Design** | [Medium →](https://prashantroot.medium.com/the-laws-of-ui-ux-5-simple-rules-behind-every-good-design-7760dee950ba) |
+| **How to Apply to Y Combinator in 2026: A Founder’s Guide to Winter 2027 and Beyond** | [Medium →](https://prashantroot.medium.com/how-to-apply-to-y-combinator-in-2026-a-founders-guide-to-winter-2027-and-beyond-27bbf600e333) |
 
 <img src="./assets/divider.svg" width="100%" />
 
