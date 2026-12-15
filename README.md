@@ -7,15 +7,15 @@
 
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Prashant — Full-Stack Engineer, Product Designer, Builder" width="100%" />
+<img src="./assets/banner.svg" alt="Prashant — Software Engineer, Product Designer, Independent Builder" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=18&duration=2800&pause=900&color=00E5A0&center=true&vCenter=true&width=720&lines=I+build+products+end-to-end;Problem+%E2%86%92+Design+%E2%86%92+Code+%E2%86%92+Market;Full-stack+engineering+with+a+designer%27s+eye;Currently+building+Svaansh+%F0%9F%9A%A7" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=18&duration=2800&pause=900&color=00E5A0&center=true&vCenter=true&width=720&lines=I+build+products+end-to-end;Problem+%E2%86%92+Design+%E2%86%92+Code+%E2%86%92+Market;Software+engineering+with+a+designer%27s+eye;Building+AeroOpt-X+%F0%9F%9A%80" alt="typing intro" />
 </a>
 
 <br/><br/>
 
-<a href="icraus.in"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=safari&logoColor=00E5A0" /></a>
+<a href="https://icraus.in"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=safari&logoColor=00E5A0" /></a>
 <a href="https://www.linkedin.com/in/prashantroot/"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://prashantroot.medium.com/"><img src="https://img.shields.io/badge/MEDIUM-0d1117?style=for-the-badge&logo=medium&logoColor=white" /></a>
 <a href="mailto:prashantforcontact@gmail.com"><img src="https://img.shields.io/badge/HIRE%20ME-00E5A0?style=for-the-badge&logo=gmail&logoColor=black" /></a>
@@ -30,18 +30,20 @@
 
 ## 👋 The Short Story
 
-I'm an **Information Technology student** who refuses to pick just one lane.
+I'm a **Software Engineer, Product Designer, and Independent Builder** focused on creating meaningful digital products and solving problems through technology, design, and strategic thinking.
 
-I start with the **problem**, design the **experience**, build the **system**, study the **market**, and keep improving what I ship. That loop is how I work, and it's why I design what I build and build what I design.
+I work across the entire product lifecycle: understanding problems, researching users and markets, designing intuitive experiences, engineering scalable systems, and continuously improving what I build.
+
+I believe great products emerge when **engineering, design, and business thinking** work together. I design what I build and build what I design.
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
 
 **🟢 Right now**
-- 🚧 Building **Svaansh**, a government career platform
-- 🎮 Designing **The Whispers of Bhangarh**
-- 🔒 Working on private product and startup ideas
+- 🚀 Developing **[AeroOpt-X](https://github.com/prashantroot/aeroopt-x)**, an aerospace engineering analysis and simulation platform.
+- 🎮 Designing **The Whispers of Bhangarh**.
+- 🔒 Exploring private product and startup ideas.
 
     </td>
     <td width="50%" valign="top">
@@ -92,7 +94,7 @@ I look beyond the code: user behavior and complaints, competitor strengths and w
 <div align="center">
 <table>
   <tr>
-    <td><a href="[SVAANSH_LINK]"><img src="./assets/card-svaansh.svg" width="480" alt="Svaansh" /></a></td>
+    <td><a href="https://github.com/prashantroot/aeroopt-x"><img src="./assets/card-aeroopt-x.svg" width="480" alt="AeroOpt-X — Aerospace Engineering Platform" /></a></td>
     <td><a href="[BHANGARH_LINK]"><img src="./assets/card-bhangarh.svg" width="480" alt="The Whispers of Bhangarh" /></a></td>
   </tr>
   <tr>
@@ -129,7 +131,6 @@ I look beyond the code: user behavior and complaints, competitor strengths and w
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Bruno](https://img.shields.io/badge/Bruno-F4AA41?style=flat-square&logo=bruno&logoColor=000000)
 
-
 **🎨 Design**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
@@ -147,7 +148,6 @@ I look beyond the code: user behavior and complaints, competitor strengths and w
 **📈 Market & Business**
 
 `Competitor Analysis` `Market Trends` `YouTube Trends` `Annual Reports` `Budgets` `Industry News` `Business Models` `User Reviews`
-
 
   </tr>
 </table>
@@ -190,6 +190,7 @@ I look beyond the code: user behavior and complaints, competitor strengths and w
 ## 🎯 Building Toward
 
 **Products · Brands · Businesses**
+
 *with depth across Software · Product · Design · Business · Research · Creativity*
 
 <br/>
